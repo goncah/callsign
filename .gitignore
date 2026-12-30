@@ -1,0 +1,10 @@
+# Temporary build folders
+print/.work.*/
+
+# Sliced output
+*.gcode
+*.gcode.3mf
+
+__pycache__/
+.DS_Store
+*~
