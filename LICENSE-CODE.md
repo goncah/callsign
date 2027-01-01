@@ -1,6 +1,6 @@
 # MIT License
 
-This licence covers the scripts in this repository: the `.sh` and `.py` files in `print/`, `print/bambu/` and `docs/`. The font in `fonts/` is covered by the [SIL Open Font License 1.1](fonts/OFL.txt). Everything else is covered by [CC BY-SA 4.0](LICENSE).
+This licence covers the scripts in this repository: the files in `test/`, and the `.sh` and `.py` files in `print/`, `print/bambu/` and `docs/`. The font in `fonts/` is covered by the [SIL Open Font License 1.1](fonts/OFL.txt). Everything else is covered by [CC BY-SA 4.0](LICENSE).
 
 Copyright (c) 2026 Hugo Gonçalves
 

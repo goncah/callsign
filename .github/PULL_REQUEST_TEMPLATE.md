@@ -10,6 +10,7 @@
 
 Delete the lines that do not apply.
 
+- [ ] `test/run.sh` says `ok` for every test
 - [ ] `print/check.sh` finds no open edges and exactly one filament change
 - [ ] A short and a long callsign and every picture still look right
 - [ ] The sign prints without supports, and the files in `print/` are updated with the default callsign

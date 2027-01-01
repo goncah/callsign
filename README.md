@@ -13,8 +13,8 @@
   <a href="callsign.scad"><b>OpenSCAD source</b></a>
 </p>
 
-> [!IMPORTANT]
-> **Project status: designed, not printed yet.** The meshes are watertight, and the project slices without supports and with exactly one colour change. Nobody has printed one so far. There will be no release before a real print has been checked.
+> [!NOTE]
+> **Project status: printed.** The CT7BUW sign has been printed and came out very well: see the [front](docs/images/print/printed-front.png) and [on the desk](docs/images/print/printed-desk.png). Other callsigns and pictures have only been checked in software.
 
 ## Highlights
 
@@ -188,6 +188,23 @@ docs/render.sh     # the pictures in this README (needs ImageMagick 7)
 ```
 
 `print/check.sh` should report 0 open edges, one body for the block, and a single change to filament 2.
+
+### Tests
+
+The tests need only [Docker](https://docs.docker.com/get-started/get-docker/) or [Podman](https://podman.io):
+
+```bash
+test/run.sh              # all tests
+test/run.sh model docs   # only these
+```
+
+| Test | What it does |
+|---|---|
+| `model` | Exports five signs with short and long callsigns and every picture. Checks that they are watertight and that all the white is above the block. |
+| `stl` | Checks that the files in `print/stl` match `callsign.scad` |
+| `docs` | Looks for broken links in the documents |
+
+The first run builds the image, which takes a few minutes. The container has no network and can't change your files. It has no Bambu Studio, so run `print/check.sh` as well to slice the project.
 
 ## Contributing
 

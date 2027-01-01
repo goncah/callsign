@@ -18,7 +18,7 @@ If you only want a sign with your own callsign, you don't need a pull request: s
 1. Fork the repository and create a branch.
 2. Edit `callsign.scad`. Use the parameters at the top where you can, rather than new numbers further down.
 3. Try a short and a long callsign, for example `W1AW` and `EA8/CT7BUW`, and every picture.
-4. Run `print/build.sh` **without a callsign**, so that the files in `print/` keep the default one. Then run `print/check.sh`.
+4. Run `print/build.sh` **without a callsign**, so that the files in `print/` keep the default one. Then run `print/check.sh`, and `test/run.sh`, which needs only Docker or Podman. Every test must say `ok`.
 5. Commit the updated files in `print/` together with the model. If the look changed, run `docs/render.sh` too.
 
 The sign must print **without supports** and with **one filament change**.
@@ -29,7 +29,7 @@ The sign must print **without supports** and with **one filament change**.
 
 - Keep each pull request to one subject.
 - Say what you printed or tested, and what you didn't.
-- Add a line under "Unreleased" in the [changelog](CHANGELOG.md).
+- Add a line under "Unreleased" at the top of the [changelog](CHANGELOG.md). Add that heading if it is not there.
 
 ## Licence
 
